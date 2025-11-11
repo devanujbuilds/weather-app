@@ -1,85 +1,85 @@
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Weather App</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="container" id="app">
-      <header>
-        <h1>Weather App — Pro</h1>
-        <div class="actions">
-          <button id="themeToggle" class="toggle" title="Toggle theme">
-            🌙 / ☀️
-          </button>
-        </div>
-        <div class="search">
-          <input
-            id="search"
-            class="input"
-            type="text"
-            placeholder="Enter city name"
-          />
-          <button id="searchBtn" class="btn">Search</button>
-        </div>
-      </header>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Weather App</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="container" id="app">
+    <header>
+    <h1>Weather App — Pro</h1>
+    <div class="actions">
+        <button id="themeToggle" class="toggle" title="Toggle theme">
+        🌙 / ☀️
+        </button>
+    </div>
+    <div class="search">
+        <input
+        id="search"
+        class="input"
+        type="text"
+        placeholder="Enter city name"
+        />
+        <button id="searchBtn" class="btn">Search</button>
+    </div>
+    </header>
 
-      <div id="loading" class="status hidden">Loading weather data…</div>
-      <div id="error" class="status error hidden">
-        <span id="errorMsg">Error</span>
-      </div>
-
-      <section id="weather-info" class="hidden">
-        <div class="current">
-          <div class="city-date">
-            <h2 id="cityName">—</h2>
-            <p id="date">—</p>
-            <p id="description">—</p>
-          </div>
-          <div class="hero">
-            <img id="weatherIcon" src="" alt="icon" />
-            <div id="temperature">—°C</div>
-          </div>
-        </div>
-
-        <div class="metrics">
-          <div class="metric">
-            <span>Humidity</span><strong id="humidity">—%</strong>
-          </div>
-          <div class="metric">
-            <span>Wind</span><strong id="windSpeed">— m/s</strong>
-          </div>
-          <div class="metric">
-            <span>Feels Like</span><strong id="feelsLike">—°C</strong>
-          </div>
-          <div class="metric">
-            <span>Pressure</span><strong id="pressure">— hPa</strong>
-          </div>
-          <div class="metric">
-            <span>Visibility</span><strong id="visibility">— km</strong>
-          </div>
-          <div class="metric">
-            <span>Min / Max</span><strong id="minmax">— / — °C</strong>
-          </div>
-          <div class="metric">
-            <span>Sunrise</span><strong id="sunrise">—</strong>
-          </div>
-          <div class="metric">
-            <span>Sunset</span><strong id="sunset">—</strong>
-          </div>
-        </div>
-
-        <h3 style="margin: 14px 0 6px">Hourly (next 24h)</h3>
-        <div id="hourly" class="hourly"></div>
-
-        <div class="forecast">
-          <h3>5-Day Forecast</h3>
-          <div id="forecastCards"></div>
-        </div>
-      </section>
+    <div id="loading" class="status hidden">Loading weather data…</div>
+    <div id="error" class="status error hidden">
+    <span id="errorMsg">Error</span>
     </div>
 
-    <script src="script.js"></script>
-  </body>
+    <section id="weather-info" class="hidden">
+    <div class="current">
+        <div class="city-date">
+        <h2 id="cityName">—</h2>
+        <p id="date">—</p>
+        <p id="description">—</p>
+        </div>
+        <div class="hero">
+        <img id="weatherIcon" src="" alt="icon" />
+        <div id="temperature">—°C</div>
+        </div>
+    </div>
+
+    <div class="metrics">
+        <div class="metric">
+        <span>Humidity</span><strong id="humidity">—%</strong>
+        </div>
+        <div class="metric">
+        <span>Wind</span><strong id="windSpeed">— m/s</strong>
+        </div>
+        <div class="metric">
+        <span>Feels Like</span><strong id="feelsLike">—°C</strong>
+        </div>
+        <div class="metric">
+        <span>Pressure</span><strong id="pressure">— hPa</strong>
+        </div>
+        <div class="metric">
+        <span>Visibility</span><strong id="visibility">— km</strong>
+        </div>
+        <div class="metric">
+        <span>Min / Max</span><strong id="minmax">— / — °C</strong>
+        </div>
+        <div class="metric">
+        <span>Sunrise</span><strong id="sunrise">—</strong>
+        </div>
+        <div class="metric">
+        <span>Sunset</span><strong id="sunset">—</strong>
+        </div>
+    </div>
+
+    <h3 style="margin: 14px 0 6px">Hourly (next 24h)</h3>
+    <div id="hourly" class="hourly"></div>
+
+    <div class="forecast">
+        <h3>5-Day Forecast</h3>
+        <div id="forecastCards"></div>
+    </div>
+    </section>
+</div>
+
+<script src="script.js"></script>
+</body>
 </html>
